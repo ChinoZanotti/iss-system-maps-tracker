@@ -8,7 +8,7 @@ import issData from "../assets/iss.json";
 export default function FilterableCharList() {
 
     const RANKS = [...new Set (
-        issData.characterAbilities.map((char) => char.rankName)
+        issData.systems.map((system) => system.systemVisited)
     )
     ];
 

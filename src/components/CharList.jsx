@@ -7,12 +7,12 @@ export default function CharList({ selectedRanks, filterText }) {
   const filteredCharacters = useMemo(() => {
     const hasAnyRank = selectedRanks.size > 0;
 
-    return issData.characterAbilities
-    .filter((char) => 
-    char.name.toLowerCase().includes(filterText.toLowerCase())
+    return issData.systems
+    .filter((data) => 
+    data.name.toLowerCase().includes(filterText.toLowerCase())
     )
-    .filter((char) => 
-    hasAnyRank ? selectedRanks.has(char.rankName) : true
+    .filter((data) => 
+    hasAnyRank ? selectedRanks.has(data.systemVisited) : true
     );
   }, [selectedRanks, filterText]);
 
@@ -21,11 +21,8 @@ export default function CharList({ selectedRanks, filterText }) {
       {filteredCharacters.map((element) => (
         <CharItem
           key={element.id}
-          rank={element.rankName}
+          visited={element.systemVisited}
           name={element.name}
-          charges={element.charges}
-          ability={element.ability}
-          comment={element.comment}
         />
       ))}
     </div>

@@ -3,51 +3,53 @@
 		{
 			"id": 1,
 			"name": "TOI-2",
+			"systemVisited": false,
 			"planet-01": {
-				"planet-name": "TOI-2",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": false
+				"planetName": "TOI-2",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": false
 			},
 			"planet-02": {
-				"planet-name": "TOI-2 B",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": false
+				"planetName": "TOI-2 B",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": false
 			},
 			"planet-03": {
-				"planet-name": "TOI-2 C",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": true
+				"planetName": "TOI-2 C",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": true
 			}
 		},
 		{
 			"id": 2,
 			"name": "81 INF",
+			"systemVisited": false,
 			"planet-01": {
-				"planet-name": "81 INF A",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": false
+				"planetName": "81 INF A",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": false
 			},
 			"planet-02": {
-				"planet-name": "81 INF B",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": true
+				"planetName": "81 INF B",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": true
 			},
 			"planet-03": {
-				"planet-name": "81 INF C",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": false
+				"planetName": "81 INF C",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": false
 			},
 			"planet-04": {
-				"planet-name": "81 INF D",
-				"planet-visited": false,
-				"planet-notes": "...",
-				"planet-has-landing": false
+				"planetName": "81 INF D",
+				"planetVisited": false,
+				"planetNotes": "...",
+				"planetHasLanding": false
 			}
 		}
 	]
